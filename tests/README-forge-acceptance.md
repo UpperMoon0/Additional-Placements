@@ -35,15 +35,6 @@ the original broken build fails the same scenario, preserving the reproduction
 world/config. **Do not substitute a structural check for this compatibility
 pass**. Do not use any production world, player data or live server ports.
 
-The fork migrates CI to the reviewed `UpperMoon0/NsTut-CICD` Jenkins
-library. The central pipeline tests both Fabric and Forge, runs this Forge
-GameTest in an isolated workspace, verifies both remapped production JARs,
-and archives exact-commit hashes and test evidence. The source Jenkinsfile
-contains only the shared-library call. The fork's **reviewed default branch**
-`1.20.1` is the only admitted Jenkins source; PR heads are not implicitly
-allowed on private CI workers. Do not confuse unit tests with live Jenkins
-acceptance or deploy an untested PR artifact.
-
 For local/isolated acceptance, the complete pinned-tool sequence is:
 
 ```sh
